@@ -1,0 +1,22 @@
+# Build
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Testes
+TestResults/
+
+# Banco local
+*.db
+
+# Pacotes
+packages/
+
+# Arquivos gerados
+*.dll
+*.pdb
+*.cache

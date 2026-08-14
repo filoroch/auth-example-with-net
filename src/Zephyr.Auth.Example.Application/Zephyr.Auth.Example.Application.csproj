@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Zephyr.Auth.Example.Domain\Zephyr.Auth.Example.Domain.csproj" />
+    <ProjectReference Include="..\Zephyr.Auth.Example.CrossCuting\Zephyr.Auth.Example.CrossCuting.csproj" />
+    <ProjectReference Include="..\Zephyr.Auth.Example.Infra\Zephyr.Auth.Example.Infra.csproj" />
+  </ItemGroup>
+</Project>

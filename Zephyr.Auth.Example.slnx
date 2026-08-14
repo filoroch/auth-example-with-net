@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Zephyr.Auth.Example.API/Zephyr.Auth.Example.API.csproj" />
+    <Project Path="src/Zephyr.Auth.Example.Application/Zephyr.Auth.Example.Application.csproj" />
+    <Project Path="src/Zephyr.Auth.Example.CrossCuting/Zephyr.Auth.Example.CrossCuting.csproj" />
+    <Project Path="src/Zephyr.Auth.Example.Domain/Zephyr.Auth.Example.Domain.csproj" />
+    <Project Path="src/Zephyr.Auth.Example.Infra/Zephyr.Auth.Example.Infra.csproj" />
+  </Folder>
+</Solution>

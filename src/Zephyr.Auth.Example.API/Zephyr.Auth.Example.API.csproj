@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="FluentNHibernate" Version="3.4.1" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.11" />
+    <PackageReference Include="NHibernate.Extensions.Sqlite" Version="10.0.2" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.9" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Zephyr.Auth.Example.Infra\Zephyr.Auth.Example.Infra.csproj" />
+    <ProjectReference Include="..\Zephyr.Auth.Example.CrossCuting\Zephyr.Auth.Example.CrossCuting.csproj" />
+    <ProjectReference Include="..\Zephyr.Auth.Example.Application\Zephyr.Auth.Example.Application.csproj" />
+  </ItemGroup>
+</Project>
